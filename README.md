@@ -1,6 +1,8 @@
 # Top Note
 
-## Top Note 2.0 (November 2026)
+## Top Note 2.0
+
+[Version 2.0.0 is available on the App Store](https://apps.apple.com/us/app/top-note/id6742725271).
 
 **One thing at a time.** Top Note shows the one note, flashcard or to-do that matters right now: in the app, on your Home Screen and Lock Screen, and with Siri.
 

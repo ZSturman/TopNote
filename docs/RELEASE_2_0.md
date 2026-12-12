@@ -1,6 +1,10 @@
 # Top Note 2.0 release record
 
-## Status (2026-11-19)
+## Public release — December 11, 2026
+
+Apple accepted the manual release of **2.0.0 (41)**. App Store Connect reports Ready for Distribution and the [US App Store](https://apps.apple.com/us/app/top-note/id6742725271) lists version 2.0.0. The physical checks below remain separate from release approval.
+
+## Submission record — November 19, 2026
 
 - Source: `main` / `release/2.0` at the commit that adds this file's parent (`cce0d58`); build 41 was archived from a clean `cce0d58` tree.
 - App Store Connect: version **2.0.0 (41)** submitted, **Waiting for Review**, release **Manual** (nothing is public until released). Build 40 was never submitted.
